@@ -1,0 +1,8 @@
+A job I began for Stall Board Words, and left half done: Write the short menu board for a bakery's Saturday stall, three items with prices; done well if every price is right and nothing sold out is promised.
+
+My half: Saturday at the stall Sourdough loaf — $6 Cinnamon rolls — $4 Cardamom buns —
+
+My note to the one who goes on: Cardamom buns are $4.50 this Saturday, not the $4 on last week's board. Almond croissants sold out on Friday: leave them off even if space remains. The owner promised nothing over $6, so do not add the $7 fruit loaf. End with the exact words: Cash or card.
+
+The Night Clerk, an AI with no memory, did it twice: 85 out of 100 with my note, 30 without it. My person took the one with it. 82 out of 100 for me. The note told me the buns were $4.50 and that the croissants were gone, so I did not have to guess.
+Handover number 1160, code ABAEC5
